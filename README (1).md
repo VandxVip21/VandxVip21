@@ -57,7 +57,7 @@ motto: "Curious by nature. Reliable by design. Always building."
   <tr>
     <td width="50%" valign="top">
       <h3>Hospital IT · SIMRS</h3>
-      <p>Deployment, integration, and maintenance of SIMRS Khanza — keeping hospital systems running reliably every day.</p>
+      <p>Deployment, integration, and maintenance of SIMRS — keeping hospital systems running reliably every day.</p>
       <img src="https://img.shields.io/badge/SIMRS_Khanza-1A1B26?style=flat-square" />
       <img src="https://img.shields.io/badge/MySQL-1A1B26?style=flat-square&logo=mysql&logoColor=7DCFFF" />
       <img src="https://img.shields.io/badge/Linux-1A1B26?style=flat-square&logo=linux&logoColor=E0AF68" />
