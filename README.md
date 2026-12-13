@@ -17,10 +17,10 @@ Building reliable systems, secure platforms, and useful software — from the in
 
 I'm a developer with interests spanning IT infrastructure, cyber security, AI automation, and full-stack engineering. I enjoy connecting the dots between dependable operations, thoughtful security, and clean product experiences.
 
-- 🖧 IT Infrastructure — systems, networking, Linux, and cloud foundations
-- 🛡️ Cyber Security — secure-by-design thinking and practical defense
-- 🤖 AI Automation — turning repetitive workflows into intelligent tools
-- 💻 Full-Stack Engineering — building across backend, frontend, and APIs
+- 🖧 **IT Infrastructure** — systems, networking, Linux, and cloud foundations
+- 🛡️ **Cyber Security** — secure-by-design thinking and practical defense
+- 🤖 **AI Automation** — turning repetitive workflows into intelligent tools
+- 💻 **Full-Stack Engineering** — building across backend, frontend, and APIs
 
 ## Tech stack & tools
 
@@ -37,7 +37,7 @@ I'm a developer with interests spanning IT infrastructure, cyber security, AI au
 ![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Cloud](https://img.shields.io/badge/Cloud_%26_DevOps-111827?style=for-the-badge&logo=icloud&logoColor=5BC0EB)
+![Cloud & DevOps](https://img.shields.io/badge/Cloud_%26_DevOps-111827?style=for-the-badge&logo=icloud&logoColor=5BC0EB)
 
 </div>
 
@@ -45,16 +45,14 @@ I'm a developer with interests spanning IT infrastructure, cyber security, AI au
 
 <div align="center">
 
-<a href="https://github.com/VandxVip21">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=VandxVip21&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="VandxVip21's GitHub stats" />
-</a>
-<a href="https://github.com/VandxVip21">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VandxVip21&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</a>
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="170" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" height="170" />
 
 <br />
 
-<a href="https://github.com/VandxVip21">
+<a href="https://git.io/streak-stats">
   <img src="https://streak-stats.demolab.com?user=VandxVip21&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
 </a>
 
@@ -64,12 +62,13 @@ I'm a developer with interests spanning IT infrastructure, cyber security, AI au
 
 <div align="center">
 
-![Contribution snake — light mode](https://raw.githubusercontent.com/VandxVip21/VandxVip21/output/github-snake.svg#gh-light-mode-only)
-![Contribution snake — dark mode](https://raw.githubusercontent.com/VandxVip21/VandxVip21/output/github-snake-dark.svg#gh-dark-mode-only)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VandxVip21/VandxVip21/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VandxVip21/VandxVip21/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/VandxVip21/VandxVip21/output/github-snake.svg" />
+</picture>
 
 </div>
-
-> The animation is generated every 12 hours by GitHub Actions. The `output` branch and image links will be available after the first successful workflow run.
 
 ---
 
