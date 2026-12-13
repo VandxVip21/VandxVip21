@@ -30,7 +30,7 @@
 
 <br />
 
-## 🧑‍💻 About me
+## About me
 
 ```yaml
 name: VandxVip
@@ -49,21 +49,21 @@ motto: "Curious by nature. Reliable by design. Always building."
 
 <br />
 
-## 🚀 Featured projects
+##  Featured projects
 
 <!-- Tip: ganti nama proyek jadi link ke repo-nya, contoh: <a href="https://github.com/VandxVip21/nama-repo"><b>LIS</b></a> -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 Hospital IT · SIMRS</h3>
+      <h3>Hospital IT · SIMRS</h3>
       <p>Deployment, integration, and maintenance of SIMRS Khanza — keeping hospital systems running reliably every day.</p>
       <img src="https://img.shields.io/badge/SIMRS_Khanza-1A1B26?style=flat-square" />
       <img src="https://img.shields.io/badge/MySQL-1A1B26?style=flat-square&logo=mysql&logoColor=7DCFFF" />
       <img src="https://img.shields.io/badge/Linux-1A1B26?style=flat-square&logo=linux&logoColor=E0AF68" />
     </td>
     <td width="50%" valign="top">
-      <h3>🧪 LIS</h3>
+      <h3>LIS</h3>
       <p>Laboratory Information System that connects directly to lab analyzers, so results flow straight into the system.</p>
       <img src="https://img.shields.io/badge/Analyzer_Integration-1A1B26?style=flat-square" />
       <img src="https://img.shields.io/badge/Healthcare-1A1B26?style=flat-square" />
@@ -71,14 +71,14 @@ motto: "Curious by nature. Reliable by design. Always building."
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🩺 MCU Web App</h3>
+      <h3>MCU Web App</h3>
       <p>Web application for managing medical check-up services, built with a Laravel backend and React frontend.</p>
       <img src="https://img.shields.io/badge/Laravel-1A1B26?style=flat-square&logo=laravel&logoColor=FF2D20" />
       <img src="https://img.shields.io/badge/React-1A1B26?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/MySQL-1A1B26?style=flat-square&logo=mysql&logoColor=7DCFFF" />
     </td>
     <td width="50%" valign="top">
-      <h3>🎬 LayarPendek</h3>
+      <h3>LayarPendek</h3>
       <p>AI-powered generator that turns stories into short animated videos for YouTube Shorts &amp; Reels.</p>
       <img src="https://img.shields.io/badge/Gemini_AI-1A1B26?style=flat-square&logo=googlegemini&logoColor=7AA2F7" />
       <img src="https://img.shields.io/badge/Animation-1A1B26?style=flat-square" />
@@ -88,7 +88,7 @@ motto: "Curious by nature. Reliable by design. Always building."
 
 <br />
 
-## 🛠️ Tech stack
+## Tech stack
 
 <table>
   <tr>
@@ -137,7 +137,7 @@ motto: "Curious by nature. Reliable by design. Always building."
 
 <br />
 
-## 📊 GitHub at a glance
+## GitHub at a glance
 
 <div align="center">
 
@@ -154,7 +154,7 @@ motto: "Curious by nature. Reliable by design. Always building."
 
 <br />
 
-## 🐍 Contribution snake
+## Contribution snake
 
 <div align="center">
 
